@@ -1,4 +1,4 @@
-`#Welcome to the forecast wiki!
+<pre><code>
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -77,7 +77,10 @@ y_test = test_data.loc[:,"y"]
 
 for i in model_hub:
     try_different_method(i)
-print("======================================================")`
+print("======================================================")
+</code></pre>
+
+
 
 
 
